@@ -1,4 +1,4 @@
-# Panzar клан _Blackfire_
+# Panzar клан \_Blackfire\_
 
 # Условия вступления
 
